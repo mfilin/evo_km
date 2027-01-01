@@ -15,6 +15,9 @@
 !packages/Main/src/
 !packages/Main/src/Controllers/
 !packages/Main/src/Controllers/HomeController.php
+!packages/Main/src/Controllers/ServiceController.php
+!packages/Main/src/Controllers/CompanyController.php
+!packages/Main/src/Controllers/ContactsController.php
 !packages/Main/generated/
 !packages/Main/generated/registry/
 !packages/Main/generated/registry/.gitkeep
