@@ -36,12 +36,27 @@ Then browse to http://evo-km.local:8080.
 
 ## Composer and database
 
-Run Composer inside the PHP container, not on Windows:
+Run Composer and Artisan inside the PHP container, not on Windows. Use the
+`cli` service (runs as `www-data`, so generated cache files keep the correct
+owner) or explicitly pass `--user www-data` to `exec`:
 
 ```powershell
-docker compose exec web composer --version
-docker compose exec web php -v
+# PHP / Artisan as www-data
+docker compose run --rm cli -v
+docker compose run --rm cli artisan cache:clear-full
+docker compose run --rm cli artisan template-registry:generate --format=all
+
+# Composer as www-data
+docker compose run --rm --entrypoint composer cli --version
+
+# Alternative for the running web container
+docker compose exec --user www-data web php -v
+docker compose exec --user www-data web php artisan cache:clear-full
 ```
+
+Do not run `docker compose exec web php artisan ...` as root: it can create
+root-owned files in `core/storage/bootstrap` (for example
+`sitePublishing.idx.php`), which breaks settings saving in Manager.
 
 Database host from the CMS container is `db`, port `3306`.
 Do not use `localhost` as the database host inside the container.

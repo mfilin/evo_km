@@ -1,6 +1,7 @@
 *
 !**/*.example
 !.gitignore
+!composer.json
 !config/
 !config/template-registry.php
 !config/app/
