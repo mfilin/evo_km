@@ -6,9 +6,15 @@
 !config/app/
 !config/app/providers/
 !config/app/providers/EvocmsTemplateRegistryServiceProvider.php
+!config/cms/
+!config/cms/settings/
+!config/cms/settings/ControllerNamespace.php
 !routes.php
 !packages/
 !packages/Main/
+!packages/Main/src/
+!packages/Main/src/Controllers/
+!packages/Main/src/Controllers/HomeController.php
 !packages/Main/generated/
 !packages/Main/generated/registry/
 !packages/Main/generated/registry/.gitkeep
