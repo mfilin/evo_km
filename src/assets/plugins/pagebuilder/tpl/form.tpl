@@ -2,7 +2,22 @@
 <script src="../assets/plugins/pagebuilder/js/jquery-ui.min.js"></script>
 <script src="../assets/plugins/pagebuilder/js/interaction.js?<?= $version ?>"></script>
 
-<?php $formid = md5(rand()); ?>
+<?php
+$formid = md5(rand());
+$adminlang = isset($adminlang) && is_array($adminlang) ? $adminlang : [];
+if (empty($adminlang['dp_dayNames']) && isset($GLOBALS['_lang']) && is_array($GLOBALS['_lang'])) {
+    $adminlang = $GLOBALS['_lang'];
+}
+$pickerDayNames = !empty($adminlang['dp_dayNames']) && strpos($adminlang['dp_dayNames'], '[') === 0
+    ? $adminlang['dp_dayNames']
+    : "['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']";
+$pickerMonthNames = !empty($adminlang['dp_monthNames']) && strpos($adminlang['dp_monthNames'], '[') === 0
+    ? $adminlang['dp_monthNames']
+    : "['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']";
+$pickerStartDay = isset($adminlang['dp_startDay']) && $adminlang['dp_startDay'] !== ''
+    ? (int) $adminlang['dp_startDay']
+    : 1;
+?>
 
 <div class="content-blocks-configs" data-formid="<?= $formid ?>">
 	<?php foreach ($configs as $filename => $config): ?> 
@@ -48,9 +63,9 @@
 			picker: {
 				yearOffset: <?= $picker['yearOffset'] ?>,
 				format: '<?= $picker['format'] ?>',
-				dayNames: <?= $adminlang['dp_dayNames'] ?>,
-				monthNames: <?= $adminlang['dp_monthNames'] ?>,
-				startDay: <?= $adminlang['dp_startDay'] ?>,
+				dayNames: <?= $pickerDayNames ?>,
+				monthNames: <?= $pickerMonthNames ?>,
+				startDay: <?= $pickerStartDay ?>,
 			}
 		} );
 	} );
