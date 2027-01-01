@@ -1,0 +1,7 @@
+interface:
+  display_name: "Evolution CMS — сборка сайтов"
+  short_description: "Файловый MVC, блоки, каталог и удобная админка Evolution"
+  default_prompt: "Используй $evolution-site-builder для сборки сайта на Evolution CMS с файловой MVC-архитектурой, удобной админкой и управляемыми блоками."
+
+policy:
+  allow_implicit_invocation: true

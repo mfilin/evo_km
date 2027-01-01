@@ -1,0 +1,14 @@
+*
+!**/*.example
+!.gitignore
+!config/
+!config/template-registry.php
+!config/app/
+!config/app/providers/
+!config/app/providers/EvocmsTemplateRegistryServiceProvider.php
+!routes.php
+!packages/
+!packages/Main/
+!packages/Main/generated/
+!packages/Main/generated/registry/
+!packages/Main/generated/registry/.gitkeep
