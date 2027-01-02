@@ -30,7 +30,17 @@ function templateId(string $alias): int
 function ensure(array $data, bool $write): int
 {
     $found = SiteContent::withTrashed()->where('parent', $data['parent'])->where('alias', $data['alias'])->first();
-    if ($found) { echo "есть      {$data['alias']}\n"; return $found->id; }
+    if ($found) {
+        $newContent = trim((string)($data['content'] ?? ''));
+        if ($write && $newContent !== '' && trim((string)$found->content) === '') {
+            $found->content = $data['content'];
+            $found->save();
+            echo "заполнено {$data['alias']}\n";
+        } else {
+            echo "есть      {$data['alias']}\n";
+        }
+        return $found->id;
+    }
     echo ($write ? "создаю    " : "создал бы ") . $data['alias'] . "\n";
     if (!$write) return -1;
     return SiteContent::create($data + [

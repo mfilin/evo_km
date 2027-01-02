@@ -27,7 +27,15 @@
         {!! $modx->runSnippet('SiteMenu') !!}
     </div>
 
+    @php
+        $currentAlias = strtolower((string) ($documentObject['alias'] ?? ''));
+        $serviceSectionAliases = ['it-autsorsing', 'obsluzhivanie-computerov', 'scs', 'video', '1c', 'po', 'websites'];
+        $showServiceSections = in_array($currentAlias, $serviceSectionAliases, true);
+    @endphp
     <main>
+        @if ($showServiceSections)
+            {!! $modx->runSnippet('PageBuilder', ['docid' => (int) $modx->getConfig('site_start'), 'blocks' => 'home_banner,section_tiles']) !!}
+        @endif
         @yield('content')
     </main>
 

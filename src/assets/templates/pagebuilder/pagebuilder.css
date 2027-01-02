@@ -41,6 +41,8 @@ body { margin: 0; color: var(--pb-text); background: var(--pb-white); font: 16px
 .pb-home-tile__icon img { display: block; width: 125px; height: 72px; object-fit: contain; }
 .pb-home-tile__label { height: 36px; display: flex; align-items: center; justify-content: center; padding: 0 4px; color: #fff; background: #4cafcc; font: 700 11px/1.05 Tahoma, Arial, sans-serif; text-align: center; transition: background-color .15s ease; }
 .pb-home-tile:hover .pb-home-tile__label, .pb-home-tile:focus-visible .pb-home-tile__label { background: #238ba9; }
+.pb-home-tile.is-active { box-shadow: 0 0 0 2px #2d8dcc, 0 2px 6px rgba(11, 61, 120, .25); }
+.pb-home-tile.is-active .pb-home-tile__label { background: #238ba9; }
 .pb-section { padding: clamp(2.5rem, 6vw, 5rem) 0; }
 .pb-section:nth-of-type(even) { background: var(--pb-sky); }
 .pb-section h1, .pb-section h2, .pb-section h3 { margin-top: 0; color: var(--pb-blue-dark); line-height: 1.18; }
