@@ -6,6 +6,6 @@ namespace EvolutionCMS\Main\Controllers;
 
 use EvolutionCMS\TemplateController;
 
-final class CompanyController extends TemplateController
+final class NewsListController extends TemplateController
 {
 }

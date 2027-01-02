@@ -1,0 +1,3516 @@
+{
+  "version": 1,
+  "tables": {
+    "categories": [
+      {
+        "id": 1,
+        "category": "Manager and Admin",
+        "rank": 0
+      }
+    ],
+    "system_eventnames": [
+      {
+        "id": 1,
+        "name": "OnAfterLoadDocumentObject",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 2,
+        "name": "OnAfterMoveDocument",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 3,
+        "name": "OnBeforeCacheUpdate",
+        "service": 4,
+        "groupname": ""
+      },
+      {
+        "id": 4,
+        "name": "OnBeforeChunkFormDelete",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 5,
+        "name": "OnBeforeChunkFormSave",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 6,
+        "name": "OnBeforeDocDuplicate",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 7,
+        "name": "OnBeforeDocFormDelete",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 8,
+        "name": "OnBeforeDocFormSave",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 9,
+        "name": "OnBeforeEmptyTrash",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 10,
+        "name": "OnBeforeFileBrowserCopy",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 11,
+        "name": "OnBeforeFileBrowserDelete",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 12,
+        "name": "OnBeforeFileBrowserMove",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 13,
+        "name": "OnBeforeFileBrowserRename",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 14,
+        "name": "OnBeforeFileBrowserUpload",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 15,
+        "name": "OnBeforeLoadDocumentObject",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 16,
+        "name": "OnBeforeLoadExtension",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 17,
+        "name": "OnBeforeManagerPageInit",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 18,
+        "name": "OnBeforeMinifyCss",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 19,
+        "name": "OnBeforeModFormDelete",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 20,
+        "name": "OnBeforeModFormSave",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 21,
+        "name": "OnBeforeMoveDocument",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 22,
+        "name": "OnBeforeParseParams",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 23,
+        "name": "OnBeforePluginFormDelete",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 24,
+        "name": "OnBeforePluginFormSave",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 25,
+        "name": "OnBeforeSaveWebPageCache",
+        "service": 4,
+        "groupname": ""
+      },
+      {
+        "id": 26,
+        "name": "OnBeforeSnipFormDelete",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 27,
+        "name": "OnBeforeSnipFormSave",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 28,
+        "name": "OnBeforeTempFormDelete",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 29,
+        "name": "OnBeforeTempFormSave",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 30,
+        "name": "OnBeforeTVFormDelete",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 31,
+        "name": "OnBeforeTVFormSave",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 32,
+        "name": "OnBeforeUserDelete",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 33,
+        "name": "OnBeforeUserLogin",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 34,
+        "name": "OnBeforeUserLogout",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 35,
+        "name": "OnBeforeUserSave",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 36,
+        "name": "OnCacheUpdate",
+        "service": 4,
+        "groupname": ""
+      },
+      {
+        "id": 37,
+        "name": "OnChunkFormDelete",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 38,
+        "name": "OnChunkFormPrerender",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 39,
+        "name": "OnChunkFormRender",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 40,
+        "name": "OnChunkFormSave",
+        "service": 1,
+        "groupname": "Chunks"
+      },
+      {
+        "id": 41,
+        "name": "OnCreateDocGroup",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 42,
+        "name": "OnDocDuplicate",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 43,
+        "name": "OnDocFormDelete",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 44,
+        "name": "OnDocFormPrerender",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 45,
+        "name": "OnDocFormRender",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 46,
+        "name": "OnDocFormSave",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 47,
+        "name": "OnDocFormTemplateRender",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 48,
+        "name": "OnDocFormUnDelete",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 49,
+        "name": "OnDocPublished",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 50,
+        "name": "OnDocUnPublished",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 51,
+        "name": "OnEmptyTrash",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 52,
+        "name": "OnFileBrowserCopy",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 53,
+        "name": "OnFileBrowserDelete",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 54,
+        "name": "OnFileBrowserInit",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 55,
+        "name": "OnFileBrowserMove",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 56,
+        "name": "OnFileBrowserRename",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 57,
+        "name": "OnFileBrowserUpload",
+        "service": 1,
+        "groupname": "File Browser Events"
+      },
+      {
+        "id": 58,
+        "name": "OnFileManagerSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 59,
+        "name": "OnFileManagerUpload",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 60,
+        "name": "OnFriendlyURLSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 61,
+        "name": "OnInterfaceSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 62,
+        "name": "OnLoadDocumentObject",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 63,
+        "name": "OnLoadSettings",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 64,
+        "name": "OnLoadWebDocument",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 65,
+        "name": "OnLoadWebPageCache",
+        "service": 4,
+        "groupname": ""
+      },
+      {
+        "id": 66,
+        "name": "OnLogEvent",
+        "service": 1,
+        "groupname": "Log Event"
+      },
+      {
+        "id": 67,
+        "name": "OnMakeDocUrl",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 68,
+        "name": "OnMakePageCacheKey",
+        "service": 4,
+        "groupname": ""
+      },
+      {
+        "id": 69,
+        "name": "OnManagerFrameLoader",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 70,
+        "name": "OnManagerLoginFormPrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 71,
+        "name": "OnManagerLoginFormRender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 72,
+        "name": "OnManagerMainFrameHeaderHTMLBlock",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 73,
+        "name": "OnManagerMenuPrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 74,
+        "name": "OnManagerNodePrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 75,
+        "name": "OnManagerNodeRender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 76,
+        "name": "OnManagerPageInit",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 77,
+        "name": "OnManagerPreFrameLoader",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 78,
+        "name": "OnManagerTopPrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 79,
+        "name": "OnManagerTreeInit",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 80,
+        "name": "OnManagerTreePrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 81,
+        "name": "OnManagerTreeRender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 82,
+        "name": "OnManagerWelcomeHome",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 83,
+        "name": "OnManagerWelcomePrerender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 84,
+        "name": "OnManagerWelcomeRender",
+        "service": 2,
+        "groupname": ""
+      },
+      {
+        "id": 85,
+        "name": "OnMiscSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 86,
+        "name": "OnModFormDelete",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 87,
+        "name": "OnModFormPrerender",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 88,
+        "name": "OnModFormRender",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 89,
+        "name": "OnModFormSave",
+        "service": 1,
+        "groupname": "Modules"
+      },
+      {
+        "id": 90,
+        "name": "OnPageNotFound",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 91,
+        "name": "OnPageUnauthorized",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 92,
+        "name": "OnParseDocument",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 93,
+        "name": "OnParseProperties",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 94,
+        "name": "OnPluginFormDelete",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 95,
+        "name": "OnPluginFormPrerender",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 96,
+        "name": "OnPluginFormRender",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 97,
+        "name": "OnPluginFormSave",
+        "service": 1,
+        "groupname": "Plugins"
+      },
+      {
+        "id": 98,
+        "name": "OnRichTextEditorInit",
+        "service": 1,
+        "groupname": "RichText Editor"
+      },
+      {
+        "id": 99,
+        "name": "OnRichTextEditorRegister",
+        "service": 1,
+        "groupname": "RichText Editor"
+      },
+      {
+        "id": 100,
+        "name": "OnSecuritySettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 101,
+        "name": "OnSiteRefresh",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 102,
+        "name": "OnSiteSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 103,
+        "name": "OnSnipFormDelete",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 104,
+        "name": "OnSnipFormPrerender",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 105,
+        "name": "OnSnipFormRender",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 106,
+        "name": "OnSnipFormSave",
+        "service": 1,
+        "groupname": "Snippets"
+      },
+      {
+        "id": 107,
+        "name": "OnStripAlias",
+        "service": 1,
+        "groupname": "Documents"
+      },
+      {
+        "id": 108,
+        "name": "OnTempFormDelete",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 109,
+        "name": "OnTempFormPrerender",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 110,
+        "name": "OnTempFormRender",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 111,
+        "name": "OnTempFormSave",
+        "service": 1,
+        "groupname": "Templates"
+      },
+      {
+        "id": 112,
+        "name": "OnTVFormDelete",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 113,
+        "name": "OnTVFormPrerender",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 114,
+        "name": "OnTVFormRender",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 115,
+        "name": "OnTVFormSave",
+        "service": 1,
+        "groupname": "Template Variables"
+      },
+      {
+        "id": 116,
+        "name": "OnUserAuthentication",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 117,
+        "name": "OnUserChangePassword",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 118,
+        "name": "OnUserCreateGroup",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 119,
+        "name": "OnUserDelete",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 120,
+        "name": "OnUserFormPrerender",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 121,
+        "name": "OnUserFormRender",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 122,
+        "name": "OnUserLogin",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 123,
+        "name": "OnUserLogout",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 124,
+        "name": "OnUserSave",
+        "service": 1,
+        "groupname": "Users"
+      },
+      {
+        "id": 125,
+        "name": "OnUserSettingsRender",
+        "service": 1,
+        "groupname": "System Settings"
+      },
+      {
+        "id": 126,
+        "name": "OnWebPageComplete",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 127,
+        "name": "OnWebPageInit",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 128,
+        "name": "OnWebPagePrerender",
+        "service": 5,
+        "groupname": ""
+      },
+      {
+        "id": 129,
+        "name": "OnBeforeMailSend",
+        "service": 1,
+        "groupname": ""
+      },
+      {
+        "id": 130,
+        "name": "OnPBContainerRender",
+        "service": 6,
+        "groupname": "PageBuilder"
+      },
+      {
+        "id": 131,
+        "name": "OnPBFieldRender",
+        "service": 6,
+        "groupname": "PageBuilder"
+      }
+    ],
+    "permissions_groups": [
+      {
+        "id": 1,
+        "name": "General",
+        "lang_key": "page_data_general",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 2,
+        "name": "Content Management",
+        "lang_key": "role_content_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 3,
+        "name": "File Management",
+        "lang_key": "role_file_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 4,
+        "name": "Category Management",
+        "lang_key": "category_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 5,
+        "name": "Module Management",
+        "lang_key": "role_module_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 6,
+        "name": "Template Management",
+        "lang_key": "role_template_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 7,
+        "name": "Snippet Management",
+        "lang_key": "role_snippet_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 8,
+        "name": "Chunk Management",
+        "lang_key": "role_chunk_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 9,
+        "name": "Plugin Management",
+        "lang_key": "role_plugin_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 10,
+        "name": "User Management",
+        "lang_key": "role_user_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 11,
+        "name": "Permissions",
+        "lang_key": "role_udperms",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 12,
+        "name": "Role Management",
+        "lang_key": "role_role_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 13,
+        "name": "Events Log Management",
+        "lang_key": "role_eventlog_management",
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 14,
+        "name": "Config Management",
+        "lang_key": "role_config_management",
+        "created_at": null,
+        "updated_at": null
+      }
+    ],
+    "permissions": [
+      {
+        "id": 1,
+        "name": "Request manager frames",
+        "key": "frames",
+        "lang_key": "role_frames",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 2,
+        "name": "Request manager intro page",
+        "key": "home",
+        "lang_key": "role_home",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 3,
+        "name": "Log out of the manager",
+        "key": "logout",
+        "lang_key": "role_logout",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 4,
+        "name": "View help pages",
+        "key": "help",
+        "lang_key": "role_help",
+        "group_id": 1,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 5,
+        "name": "View action completed screen",
+        "key": "action_ok",
+        "lang_key": "role_actionok",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 6,
+        "name": "View error dialog",
+        "key": "error_dialog",
+        "lang_key": "role_errors",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 7,
+        "name": "View the about page",
+        "key": "about",
+        "lang_key": "role_about",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 8,
+        "name": "View credits",
+        "key": "credits",
+        "lang_key": "role_credits",
+        "group_id": 1,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 9,
+        "name": "Change password",
+        "key": "change_password",
+        "lang_key": "role_change_password",
+        "group_id": 1,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 10,
+        "name": "Save password",
+        "key": "save_password",
+        "lang_key": "role_save_password",
+        "group_id": 1,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 11,
+        "name": "View a Resource's data",
+        "key": "view_document",
+        "lang_key": "role_view_docdata",
+        "group_id": 2,
+        "disabled": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 12,
+        "name": "Create new Resources",
+        "key": "new_document",
+        "lang_key": "role_create_doc",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 13,
+        "name": "Edit a Resource",
+        "key": "edit_document",
+        "lang_key": "role_edit_doc",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 14,
+        "name": "Change Resource-Type",
+        "key": "change_resourcetype",
+        "lang_key": "role_change_resourcetype",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 15,
+        "name": "Save Resources",
+        "key": "save_document",
+        "lang_key": "role_save_doc",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 16,
+        "name": "Publish Resources",
+        "key": "publish_document",
+        "lang_key": "role_publish_doc",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 17,
+        "name": "Delete Resources",
+        "key": "delete_document",
+        "lang_key": "role_delete_doc",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 18,
+        "name": "Permanently purge deleted Resources",
+        "key": "empty_trash",
+        "lang_key": "role_empty_trash",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 19,
+        "name": "Empty the site's cache",
+        "key": "empty_cache",
+        "lang_key": "role_cache_refresh",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 20,
+        "name": "View Unpublished Resources",
+        "key": "view_unpublished",
+        "lang_key": "role_view_unpublished",
+        "group_id": 2,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 21,
+        "name": "Use the file manager (full root access)",
+        "key": "file_manager",
+        "lang_key": "role_file_manager",
+        "group_id": 3,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 22,
+        "name": "Manage assets/files",
+        "key": "assets_files",
+        "lang_key": "role_assets_files",
+        "group_id": 3,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 23,
+        "name": "Manage assets/images",
+        "key": "assets_images",
+        "lang_key": "role_assets_images",
+        "group_id": 3,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 24,
+        "name": "Use the Category Manager",
+        "key": "category_manager",
+        "lang_key": "role_category_manager",
+        "group_id": 4,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 25,
+        "name": "Create new Module",
+        "key": "new_module",
+        "lang_key": "role_new_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 26,
+        "name": "Edit Module",
+        "key": "edit_module",
+        "lang_key": "role_edit_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 27,
+        "name": "Save Module",
+        "key": "save_module",
+        "lang_key": "role_save_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 28,
+        "name": "Delete Module",
+        "key": "delete_module",
+        "lang_key": "role_delete_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 29,
+        "name": "Run Module",
+        "key": "exec_module",
+        "lang_key": "role_run_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 30,
+        "name": "List Module",
+        "key": "list_module",
+        "lang_key": "role_list_module",
+        "group_id": 5,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 31,
+        "name": "Create new site Templates",
+        "key": "new_template",
+        "lang_key": "role_create_template",
+        "group_id": 6,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 32,
+        "name": "Edit site Templates",
+        "key": "edit_template",
+        "lang_key": "role_edit_template",
+        "group_id": 6,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 33,
+        "name": "Save Templates",
+        "key": "save_template",
+        "lang_key": "role_save_template",
+        "group_id": 6,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 34,
+        "name": "Delete Templates",
+        "key": "delete_template",
+        "lang_key": "role_delete_template",
+        "group_id": 6,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 35,
+        "name": "Create new Snippets",
+        "key": "new_snippet",
+        "lang_key": "role_create_snippet",
+        "group_id": 7,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 36,
+        "name": "Edit Snippets",
+        "key": "edit_snippet",
+        "lang_key": "role_edit_snippet",
+        "group_id": 7,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 37,
+        "name": "Save Snippets",
+        "key": "save_snippet",
+        "lang_key": "role_save_snippet",
+        "group_id": 7,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 38,
+        "name": "Delete Snippets",
+        "key": "delete_snippet",
+        "lang_key": "role_delete_snippet",
+        "group_id": 7,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 39,
+        "name": "Create new Chunks",
+        "key": "new_chunk",
+        "lang_key": "role_create_chunk",
+        "group_id": 8,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 40,
+        "name": "Edit Chunks",
+        "key": "edit_chunk",
+        "lang_key": "role_edit_chunk",
+        "group_id": 8,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 41,
+        "name": "Save Chunks",
+        "key": "save_chunk",
+        "lang_key": "role_save_chunk",
+        "group_id": 8,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 42,
+        "name": "Delete Chunks",
+        "key": "delete_chunk",
+        "lang_key": "role_delete_chunk",
+        "group_id": 8,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 43,
+        "name": "Create new Plugins",
+        "key": "new_plugin",
+        "lang_key": "role_create_plugin",
+        "group_id": 9,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 44,
+        "name": "Edit Plugins",
+        "key": "edit_plugin",
+        "lang_key": "role_edit_plugin",
+        "group_id": 9,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 45,
+        "name": "Save Plugins",
+        "key": "save_plugin",
+        "lang_key": "role_save_plugin",
+        "group_id": 9,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 46,
+        "name": "Delete Plugins",
+        "key": "delete_plugin",
+        "lang_key": "role_delete_plugin",
+        "group_id": 9,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 47,
+        "name": "Create new users",
+        "key": "new_user",
+        "lang_key": "role_new_user",
+        "group_id": 10,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 48,
+        "name": "Edit users",
+        "key": "edit_user",
+        "lang_key": "role_edit_user",
+        "group_id": 10,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 49,
+        "name": "Save users",
+        "key": "save_user",
+        "lang_key": "role_save_user",
+        "group_id": 10,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 50,
+        "name": "Delete users",
+        "key": "delete_user",
+        "lang_key": "role_delete_user",
+        "group_id": 10,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 51,
+        "name": "Manager access permissions",
+        "key": "access_permissions",
+        "lang_key": "manager_access_permissions",
+        "group_id": 11,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 52,
+        "name": "Manage document and user groups",
+        "key": "manage_groups",
+        "lang_key": "manage_groups",
+        "group_id": 11,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 53,
+        "name": "Manage document permissions",
+        "key": "manage_document_permissions",
+        "lang_key": "manage_document_permissions",
+        "group_id": 11,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 54,
+        "name": "Manage module permissions",
+        "key": "manage_module_permissions",
+        "lang_key": "manage_module_permissions",
+        "group_id": 11,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 55,
+        "name": "Manage TV permissions",
+        "key": "manage_tv_permissions",
+        "lang_key": "manage_tv_permissions",
+        "group_id": 11,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 56,
+        "name": "Create new roles",
+        "key": "new_role",
+        "lang_key": "role_new_role",
+        "group_id": 12,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 57,
+        "name": "Edit roles",
+        "key": "edit_role",
+        "lang_key": "role_edit_role",
+        "group_id": 12,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 58,
+        "name": "Save roles",
+        "key": "save_role",
+        "lang_key": "role_save_role",
+        "group_id": 12,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 59,
+        "name": "Delete roles",
+        "key": "delete_role",
+        "lang_key": "role_delete_role",
+        "group_id": 12,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 60,
+        "name": "View event log",
+        "key": "view_eventlog",
+        "lang_key": "role_view_eventlog",
+        "group_id": 13,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 61,
+        "name": "Delete event log",
+        "key": "delete_eventlog",
+        "lang_key": "role_delete_eventlog",
+        "group_id": 13,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 62,
+        "name": "View system logs",
+        "key": "logs",
+        "lang_key": "role_view_logs",
+        "group_id": 14,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 63,
+        "name": "Change site settings",
+        "key": "settings",
+        "lang_key": "role_edit_settings",
+        "group_id": 14,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 64,
+        "name": "Use the Backup Manager",
+        "key": "bk_manager",
+        "lang_key": "role_bk_manager",
+        "group_id": 14,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 65,
+        "name": "Remove Locks",
+        "key": "remove_locks",
+        "lang_key": "role_remove_locks",
+        "group_id": 14,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 66,
+        "name": "Display Locks",
+        "key": "display_locks",
+        "lang_key": "role_display_locks",
+        "group_id": 14,
+        "disabled": 0,
+        "created_at": null,
+        "updated_at": null
+      }
+    ],
+    "user_roles": [
+      {
+        "id": 1,
+        "name": "Administrator",
+        "description": "Site administrators have full access to all functions"
+      },
+      {
+        "id": 2,
+        "name": "Editor",
+        "description": "Limited to managing content"
+      },
+      {
+        "id": 3,
+        "name": "Publisher",
+        "description": "Editor with expanded permissions including manage users, update Elements and site settings"
+      }
+    ],
+    "role_permissions": [
+      {
+        "id": 1,
+        "permission": "frames",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 2,
+        "permission": "home",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 3,
+        "permission": "logout",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 4,
+        "permission": "help",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 5,
+        "permission": "role_actionok",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 6,
+        "permission": "error_dialog",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 7,
+        "permission": "about",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 8,
+        "permission": "credits",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 9,
+        "permission": "change_password",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 10,
+        "permission": "save_password",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 11,
+        "permission": "view_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 12,
+        "permission": "new_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 13,
+        "permission": "edit_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 14,
+        "permission": "change_resourcetype",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 15,
+        "permission": "save_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 16,
+        "permission": "publish_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 17,
+        "permission": "delete_document",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 18,
+        "permission": "empty_trash",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 19,
+        "permission": "empty_cache",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 20,
+        "permission": "view_unpublished",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 21,
+        "permission": "file_manager",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 22,
+        "permission": "assets_files",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 23,
+        "permission": "assets_images",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 24,
+        "permission": "category_manager",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 25,
+        "permission": "new_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 26,
+        "permission": "edit_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 27,
+        "permission": "save_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 28,
+        "permission": "delete_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 29,
+        "permission": "exec_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 30,
+        "permission": "list_module",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 31,
+        "permission": "new_template",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 32,
+        "permission": "edit_template",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 33,
+        "permission": "save_template",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 34,
+        "permission": "delete_template",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 35,
+        "permission": "new_snippet",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 36,
+        "permission": "edit_snippet",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 37,
+        "permission": "save_snippet",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 38,
+        "permission": "delete_snippet",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 39,
+        "permission": "new_chunk",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 40,
+        "permission": "edit_chunk",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 41,
+        "permission": "save_chunk",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 42,
+        "permission": "delete_chunk",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 43,
+        "permission": "new_plugin",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 44,
+        "permission": "edit_plugin",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 45,
+        "permission": "save_plugin",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 46,
+        "permission": "delete_plugin",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 47,
+        "permission": "new_user",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 48,
+        "permission": "edit_user",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 49,
+        "permission": "save_user",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 50,
+        "permission": "delete_user",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 51,
+        "permission": "access_permissions",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 52,
+        "permission": "manage_groups",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 53,
+        "permission": "manage_document_permissions",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 54,
+        "permission": "manage_module_permissions",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 55,
+        "permission": "manage_tv_permissions",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 56,
+        "permission": "new_role",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 57,
+        "permission": "edit_role",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 58,
+        "permission": "save_role",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 59,
+        "permission": "delete_role",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 60,
+        "permission": "view_eventlog",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 61,
+        "permission": "delete_eventlog",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 62,
+        "permission": "logs",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 63,
+        "permission": "settings",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 64,
+        "permission": "bk_manager",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 65,
+        "permission": "remove_locks",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 66,
+        "permission": "display_locks",
+        "role_id": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 67,
+        "permission": "frames",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 68,
+        "permission": "home",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 69,
+        "permission": "logout",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 70,
+        "permission": "help",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 71,
+        "permission": "role_actionok",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 72,
+        "permission": "error_dialog",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 73,
+        "permission": "about",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 74,
+        "permission": "credits",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 75,
+        "permission": "change_password",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 76,
+        "permission": "save_password",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 77,
+        "permission": "view_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 78,
+        "permission": "new_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 79,
+        "permission": "edit_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 80,
+        "permission": "change_resourcetype",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 81,
+        "permission": "save_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 82,
+        "permission": "publish_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 83,
+        "permission": "delete_document",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 84,
+        "permission": "empty_cache",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 85,
+        "permission": "view_unpublished",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 86,
+        "permission": "file_manager",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 87,
+        "permission": "assets_files",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 88,
+        "permission": "assets_images",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 89,
+        "permission": "exec_module",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 90,
+        "permission": "list_module",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 91,
+        "permission": "edit_chunk",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 92,
+        "permission": "save_chunk",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 93,
+        "permission": "remove_locks",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 94,
+        "permission": "display_locks",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 95,
+        "permission": "access_permissions",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 96,
+        "permission": "manage_document_permissions",
+        "role_id": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 97,
+        "permission": "frames",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 98,
+        "permission": "home",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 99,
+        "permission": "logout",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 100,
+        "permission": "help",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 101,
+        "permission": "role_actionok",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 102,
+        "permission": "error_dialog",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 103,
+        "permission": "about",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 104,
+        "permission": "credits",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 105,
+        "permission": "change_password",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 106,
+        "permission": "save_password",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 107,
+        "permission": "view_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 108,
+        "permission": "new_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 109,
+        "permission": "edit_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 110,
+        "permission": "change_resourcetype",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 111,
+        "permission": "save_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 112,
+        "permission": "publish_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 113,
+        "permission": "delete_document",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 114,
+        "permission": "empty_trash",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 115,
+        "permission": "empty_cache",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 116,
+        "permission": "view_unpublished",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 117,
+        "permission": "file_manager",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 118,
+        "permission": "assets_files",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 119,
+        "permission": "assets_images",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 120,
+        "permission": "exec_module",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 121,
+        "permission": "list_module",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 122,
+        "permission": "new_template",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 123,
+        "permission": "edit_template",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 124,
+        "permission": "save_template",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 125,
+        "permission": "delete_template",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 126,
+        "permission": "new_chunk",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 127,
+        "permission": "edit_chunk",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 128,
+        "permission": "save_chunk",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 129,
+        "permission": "delete_chunk",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 130,
+        "permission": "new_user",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 131,
+        "permission": "edit_user",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 132,
+        "permission": "save_user",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 133,
+        "permission": "delete_user",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 134,
+        "permission": "logs",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 135,
+        "permission": "settings",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 136,
+        "permission": "bk_manager",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 137,
+        "permission": "remove_locks",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 138,
+        "permission": "display_locks",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 139,
+        "permission": "access_permissions",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 140,
+        "permission": "manage_document_permissions",
+        "role_id": 3,
+        "created_at": null,
+        "updated_at": null
+      }
+    ],
+    "site_templates": [
+      {
+        "id": 1,
+        "templatename": "Minimal Template",
+        "templatealias": "",
+        "templatecontroller": "",
+        "description": "Default minimal empty template (content returned only)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "[*content*]",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 2,
+        "templatename": "home",
+        "templatealias": "home",
+        "templatecontroller": "HomeController",
+        "description": "Home page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/home.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 3,
+        "templatename": "service",
+        "templatealias": "service",
+        "templatecontroller": "ServiceController",
+        "description": "Service page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/service.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 4,
+        "templatename": "page",
+        "templatealias": "page",
+        "templatecontroller": "PageController",
+        "description": "Generic content page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/page.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 5,
+        "templatename": "contacts",
+        "templatealias": "contacts",
+        "templatecontroller": "ContactsController",
+        "description": "Contacts page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/contacts.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 6,
+        "templatename": "service-pricing",
+        "templatealias": "service-pricing",
+        "templatecontroller": "",
+        "description": "Legacy price table template",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "<!doctype html><html lang=\"ru\"><head>{{page_meta}}</head><body>{{site_header}}<main>[[PageBuilder]][*content*]</main>{{site_footer}}</body></html>",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 7,
+        "templatename": "news-item",
+        "templatealias": "news-item",
+        "templatecontroller": "NewsItemController",
+        "description": "News item page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/news-item.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 8,
+        "templatename": "news-list",
+        "templatealias": "news-list",
+        "templatecontroller": "NewsListController",
+        "description": "News list page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/news-list.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 9,
+        "templatename": "article-item",
+        "templatealias": "article-item",
+        "templatecontroller": "ArticleItemController",
+        "description": "Article item page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/article-item.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      },
+      {
+        "id": 10,
+        "templatename": "article-list",
+        "templatealias": "article-list",
+        "templatecontroller": "ArticleListController",
+        "description": "Article list page (layout: layouts/main)",
+        "editor_type": 0,
+        "category": 0,
+        "icon": "",
+        "template_type": 0,
+        "content": "{{-- Rendered by views/article-list.blade.php --}}",
+        "locked": 0,
+        "selectable": 1,
+        "createdon": 0,
+        "editedon": 0
+      }
+    ],
+    "site_htmlsnippets": [
+      {
+        "id": 1,
+        "name": "page_meta",
+        "description": "Page metadata",
+        "editor_type": 0,
+        "editor_name": "none",
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>[*pagetitle*]</title><meta name=\"description\" content=\"[*description*]\"><link rel=\"stylesheet\" href=\"[(site_url)]assets/templates/pagebuilder/pagebuilder.css\">",
+        "locked": 0,
+        "createdon": 1798486994,
+        "editedon": 1798486994,
+        "disabled": 0
+      },
+      {
+        "id": 2,
+        "name": "site_header",
+        "description": "Shared site header",
+        "editor_type": 0,
+        "editor_name": "none",
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<div class=\"site-shell\">\n<header class=\"site-header\">\n    <div class=\"site-header__inner\">\n        <img class=\"site-header__ribbon\" src=\"[(site_url)]assets/templates/original/images/lenta.png\" alt=\"IT-аутсорсинг\">\n        <div class=\"site-header__brand\">\n            <div class=\"site-header__title\">КМ-ИНИЦИАТИВА</div>\n            <div class=\"site-header__subtitle\">Разработка и внедрение систем<br>автоматизации и ИТ-решений</div>\n        </div>\n        <div class=\"site-header__contacts\">\n            <a class=\"site-header__phone\" href=\"tel:+79275100764\">8 (927) 510-07-64</a>\n            <a class=\"site-header__phone\" href=\"tel:+78442500764\">8 (8442) 50-07-64</a>\n            <a href=\"mailto:info@km-ini.ru\">info@km-ini.ru</a>\n        </div>\n    </div>\n</header>\n{{main_menu}}\n</div>",
+        "locked": 0,
+        "createdon": 1798486994,
+        "editedon": 1798486994,
+        "disabled": 0
+      },
+      {
+        "id": 3,
+        "name": "main_menu",
+        "description": "Shared main menu",
+        "editor_type": 0,
+        "editor_name": "none",
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "[[SiteMenu]]",
+        "locked": 0,
+        "createdon": 1798486994,
+        "editedon": 1798486994,
+        "disabled": 0
+      },
+      {
+        "id": 4,
+        "name": "site_footer",
+        "description": "Shared site footer",
+        "editor_type": 0,
+        "editor_name": "none",
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<footer class=\"site-footer\"><div class=\"site-container\"><p>KM-INI</p></div></footer>",
+        "locked": 0,
+        "createdon": 1798486994,
+        "editedon": 1798486994,
+        "disabled": 0
+      }
+    ],
+    "site_snippets": [
+      {
+        "id": 1,
+        "name": "PageBuilder",
+        "description": "PageBuilder 1.3.11 renderer",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<?php\n/**\n * PageBuilder\n * \n * output content sections for current page\n * \n * @version     1.3.11\n * @author      mnoskov\n * @category    snippet\n * @internal    @properties\n * @internal    @modx_category Content\n * @internal    @installset base,sample\n */\n \ninclude_once MODX_BASE_PATH . 'assets/plugins/pagebuilder/pagebuilder.php';\nreturn (new PageBuilder($modx))->render($params);\n\n",
+        "locked": 0,
+        "properties": "",
+        "moduleguid": "",
+        "createdon": 1798486660,
+        "editedon": 1798486660,
+        "disabled": 0
+      },
+      {
+        "id": 2,
+        "name": "PageBuilderNewsPrepare",
+        "description": "Native child-resource preparation for PageBuilder news block",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<?php\n\nif (!isset($values) || !is_array($values)) {\n    return;\n}\n\n$source = (int)($values['source_resource'] ?? 0);\n$limit = max(1, min(20, (int)($values['limit'] ?? 3)));\n$showDate = !empty($values['show_date']);\n\nif ($source < 1) {\n    $values['items'] = '';\n    $values['empty_state'] = 'Новости появятся после добавления подтверждённых материалов.';\n    return;\n}\n\n$table = $modx->getFullTableName('site_content');\n$query = $modx->db->select(\n    'id,pagetitle,alias,introtext,createdon',\n    $table,\n    \"`parent` = {$source} AND `published` = 1 AND `deleted` = 0\",\n    '`publishedon` DESC, `createdon` DESC',\n    $limit\n);\n\n$templatePath = MODX_BASE_PATH . 'assets/templates/pagebuilder/blocks/news_item.tpl';\n$template = is_readable($templatePath) ? file_get_contents($templatePath) : '';\n$items = '';\n\nwhile ($row = $modx->db->getRow($query)) {\n    $date = $row['createdon'] ? date('Y-m-d', (int)$row['createdon']) : '';\n    $data = [\n        'image' => '',\n        'image_alt' => '',\n        'date' => $showDate ? $date : '',\n        'date_iso' => $date,\n        'url' => $modx->makeUrl((int)$row['id']),\n        'title' => htmlspecialchars($row['pagetitle'], ENT_QUOTES, 'UTF-8'),\n        'summary' => htmlspecialchars(strip_tags($row['introtext']), ENT_QUOTES, 'UTF-8'),\n    ];\n    $items .= $modx->parseText($template, $data);\n}\n\n$values['items'] = $items;\n$values['empty_state'] = $items === ''\n    ? 'Раздел новостей будет опубликован после добавления подтверждённых материалов.'\n    : '';\n",
+        "locked": 0,
+        "properties": "",
+        "moduleguid": "",
+        "createdon": 1798486994,
+        "editedon": 1798489246,
+        "disabled": 0
+      },
+      {
+        "id": 3,
+        "name": "SiteMenu",
+        "description": "Native resource menu for PageBuilder site shell",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "$startId = (int)$modx->getConfig('site_start');\n$currentId = (int)$modx->documentIdentifier;\n$table = $modx->getFullTableName('site_content');\n$query = $modx->db->select(\n    'id,pagetitle',\n    $table,\n    '`published` = 1 AND `deleted` = 0 AND `parent` = 0',\n    '`menuindex` ASC, `pagetitle` ASC'\n);\n\n$items = [];\nwhile ($row = $modx->db->getRow($query)) {\n    $id = (int)$row['id'];\n    $label = $id === $startId ? 'Главная' : $row['pagetitle'];\n    $active = $id === $currentId ? ' class=\"is-active\" aria-current=\"page\"' : '';\n    $items[] = sprintf(\n        '<li><a href=\"%s\"%s>%s</a></li>',\n        htmlspecialchars($modx->makeUrl($id), ENT_QUOTES, 'UTF-8'),\n        $active,\n        htmlspecialchars($label, ENT_QUOTES, 'UTF-8')\n    );\n}\n\nreturn $items\n    ? '<nav class=\"site-nav\" aria-label=\"Основное меню\"><ul class=\"site-menu\">' . implode('', $items) . '</ul></nav>'\n    : '';",
+        "locked": 0,
+        "properties": "",
+        "moduleguid": "",
+        "createdon": 1798486994,
+        "editedon": 1798488246,
+        "disabled": 0
+      },
+      {
+        "id": 4,
+        "name": "PageBuilderLinksPrepare",
+        "description": "Native resource link preparation for PageBuilder blocks",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "snippet": "<?php\n\nif (!isset($values) || !is_array($values)) {\n    return;\n}\n\n$url = static function ($id) use ($modx) {\n    $id = (int)$id;\n    return $id > 0 ? htmlspecialchars($modx->makeUrl($id), ENT_QUOTES, 'UTF-8') : '';\n};\n\n$link = static function ($id, $label) use ($url) {\n    $href = $url($id);\n    if ($href === '') {\n        return '';\n    }\n    return '<a class=\"pb-link\" href=\"' . $href . '\">' .\n        htmlspecialchars((string)$label, ENT_QUOTES, 'UTF-8') . '</a>';\n};\n\nif (array_key_exists('primary_link_resource', $values)) {\n    $values['primary_link_html'] = $link($values['primary_link_resource'], $values['primary_link_label'] ?? '');\n}\nif (array_key_exists('secondary_link_resource', $values)) {\n    $values['secondary_link_html'] = $link($values['secondary_link_resource'], $values['secondary_link_label'] ?? '');\n}\nif (array_key_exists('link_resource', $values)) {\n    $values['link_html'] = $link($values['link_resource'], $values['link_label'] ?? '');\n}\nif (array_key_exists('button_link_resource', $values)) {\n    $values['button_html'] = '';\n    $href = $url($values['button_link_resource']);\n    if ($href !== '') {\n        $values['button_html'] = '<a class=\"pb-button pb-button--primary\" href=\"' . $href . '\">' .\n            htmlspecialchars((string)($values['button_label'] ?? ''), ENT_QUOTES, 'UTF-8') . '</a>';\n    }\n}\nif (array_key_exists('source_resource', $values)) {\n    $sourceUrl = $url($values['source_resource']);\n    $values['source_html'] = $sourceUrl === ''\n        ? ''\n        : '<a class=\"pb-link\" href=\"' . $sourceUrl . '\">Открыть раздел</a>';\n}\nif (array_key_exists('image', $values)) {\n    $image = trim((string)$values['image']);\n    $values['image_html'] = $image === ''\n        ? ''\n        : '<img src=\"' . htmlspecialchars($image, ENT_QUOTES, 'UTF-8') . '\" alt=\"' .\n          htmlspecialchars((string)($values['image_alt'] ?? $values['alt'] ?? ''), ENT_QUOTES, 'UTF-8') .\n          '\" loading=\"lazy\">';\n}\n\nif (isset($values['items']) && is_array($values['items'])) {\n    $hasItems = false;\n    foreach ($values['items'] as &$item) {\n        if (isset($item['resource'])) {\n            $id = (int)$item['resource'];\n            $item['resource_url'] = $url($id);\n            $item['resource_title'] = $id > 0\n                ? htmlspecialchars((string)$modx->getField('pagetitle', $id), ENT_QUOTES, 'UTF-8')\n                : '';\n            $item['card_link_html'] = $link($id, $item['link_label'] ?? '');\n        }\n        if (isset($item['link_resource'])) {\n            $item['link_url'] = $url($item['link_resource']);\n        }\n        if (array_key_exists('image', $item)) {\n            $image = trim((string)$item['image']);\n            $item['image_html'] = $image === ''\n                ? ''\n                : '<img src=\"' . htmlspecialchars($image, ENT_QUOTES, 'UTF-8') . '\" alt=\"' .\n                  htmlspecialchars((string)($item['image_alt'] ?? $item['alt'] ?? ''), ENT_QUOTES, 'UTF-8') .\n                  '\" loading=\"lazy\">';\n            $hasItems = $hasItems || $image !== '';\n        }\n        $hasItems = $hasItems || !empty($item['resource']);\n    }\n    unset($item);\n    if (!$hasItems && isset($values['source_resource'])) {\n        $values['empty_state'] = 'Галерея будет опубликована после добавления подтверждённых материалов.';\n    } elseif (!$hasItems && isset($values['title']) && isset($values['items'])) {\n        $values['empty_state'] = 'Карточки услуг появятся после создания и проверки ресурсов услуг.';\n    } else {\n        $values['empty_state'] = '';\n    }\n}\n",
+        "locked": 0,
+        "properties": "",
+        "moduleguid": "",
+        "createdon": 1798487494,
+        "editedon": 1798488977,
+        "disabled": 0
+      }
+    ],
+    "site_plugins": [
+      {
+        "id": 1,
+        "name": "AboutEvoWidget",
+        "description": "<strong>1.1.1</strong> displays useful links at the dashboardn",
+        "editor_type": 0,
+        "category": 1,
+        "cache_type": 0,
+        "plugincode": "require MODX_BASE_PATH.'assets/plugins/aboutevo/plugin.aboutevo.php';\r\n",
+        "locked": 0,
+        "properties": "{\"col_lg\":[{\"label\":\"Widget width\",\"type\":\"list\",\"value\":\"6\",\"options\":\"1,2,3,4,5,6,7,8,9,10,11,12\",\"default\":\"6\",\"desc\":\"\"}],\"menu_index\":[{\"label\":\"Output position\",\"type\":\"text\",\"value\":\"11\",\"default\":\"11\",\"desc\":\"\"}],\"hide_menu\":[{\"label\":\"Hide\",\"type\":\"list\",\"value\":\"0\",\"options\":\"0,1\",\"default\":\"0\",\"desc\":\"\"}]}",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798485803,
+        "editedon": 1798485803
+      },
+      {
+        "id": 2,
+        "name": "CodeMirror",
+        "description": "<strong>1.7</strong> JavaScript library that can be used to create a relatively pleasant editor interface based on CodeMirror 5.33 (released on 21-12-2017)",
+        "editor_type": 0,
+        "category": 1,
+        "cache_type": 0,
+        "plugincode": "\r\n/**\r\n * CodeMirror\r\n *\r\n * JavaScript library that can be used to create a relatively pleasant editor interface based on CodeMirror 5.33 (released on 21-12-2017)\r\n *\r\n * @category    plugin\r\n * @version     1.7\r\n * @license     http://www.gnu.org/copyleft/gpl.html GNU Public License (GPL)\r\n * @package     evo\r\n * @internal    @events OnDocFormRender,OnChunkFormRender,OnModFormRender,OnPluginFormRender,OnSnipFormRender,OnTempFormRender,OnRichTextEditorInit,OnTVFormRender\r\n * @internal    @modx_category Manager and Admin\r\n * @internal    @properties &theme=Theme;list;default,ambiance,blackboard,cobalt,eclipse,elegant,erlang-dark,lesser-dark,midnight,monokai,neat,night,one-dark,rubyblue,solarized,twilight,vibrant-ink,xq-dark,xq-light;default &darktheme=Dark Theme;list;default,ambiance,blackboard,cobalt,eclipse,elegant,erlang-dark,lesser-dark,midnight,monokai,neat,night,one-dark,rubyblue,solarized,twilight,vibrant-ink,xq-dark,xq-light;one-dark &fontSize=Font-size;list;10,11,12,13,14,15,16,17,18;14 &lineHeight=Line-height;list;1,1.1,1.2,1.3,1.4,1.5;1.3 &indentUnit=Indent unit;int;4 &tabSize=The width of a tab character;int;4 &lineWrapping=lineWrapping;list;true,false;true &matchBrackets=matchBrackets;list;true,false;true &activeLine=activeLine;list;true,false;false &emmet=emmet;list;true,false;true &search=search;list;true,false;true &indentWithTabs=indentWithTabs;list;true,false;true &undoDepth=undoDepth;int;200 &historyEventDelay=historyEventDelay;int;1250\r\n * @internal    @installset base\r\n * @reportissues https://github.com/evolution-cms/evolution/issues/\r\n * @documentation Official docs https://codemirror.net/doc/manual.html\r\n * @author      hansek from http://www.modxcms.cz\r\n * @author      update Mihanik71\r\n * @author      update Deesen\r\n * @author      update 64j\r\n * @lastupdate  08-01-2018\r\n */\r\n\r\n$_CM_BASE = 'assets/plugins/codemirror/';\r\n\r\n$_CM_URL = MODX_SITE_URL . $_CM_BASE;\r\n\r\nrequire(MODX_BASE_PATH. $_CM_BASE .'codemirror.plugin.php');\r\n",
+        "locked": 0,
+        "properties": "{\"theme\":[{\"label\":\"Theme\",\"type\":\"list\",\"value\":\"default\",\"options\":\"default,ambiance,blackboard,cobalt,eclipse,elegant,erlang-dark,lesser-dark,midnight,monokai,neat,night,one-dark,rubyblue,solarized,twilight,vibrant-ink,xq-dark,xq-light\",\"default\":\"default\",\"desc\":\"\"}],\"darktheme\":[{\"label\":\"Dark Theme\",\"type\":\"list\",\"value\":\"one-dark\",\"options\":\"default,ambiance,blackboard,cobalt,eclipse,elegant,erlang-dark,lesser-dark,midnight,monokai,neat,night,one-dark,rubyblue,solarized,twilight,vibrant-ink,xq-dark,xq-light\",\"default\":\"one-dark\",\"desc\":\"\"}],\"fontSize\":[{\"label\":\"Font-size\",\"type\":\"list\",\"value\":\"14\",\"options\":\"10,11,12,13,14,15,16,17,18\",\"default\":\"14\",\"desc\":\"\"}],\"lineHeight\":[{\"label\":\"Line-height\",\"type\":\"list\",\"value\":\"1.3\",\"options\":\"1,1.1,1.2,1.3,1.4,1.5\",\"default\":\"1.3\",\"desc\":\"\"}],\"indentUnit\":[{\"label\":\"Indent unit\",\"type\":\"int\",\"value\":\"4\",\"default\":\"4\",\"desc\":\"\"}],\"tabSize\":[{\"label\":\"The width of a tab character\",\"type\":\"int\",\"value\":\"4\",\"default\":\"4\",\"desc\":\"\"}],\"lineWrapping\":[{\"label\":\"lineWrapping\",\"type\":\"list\",\"value\":\"true\",\"options\":\"true,false\",\"default\":\"true\",\"desc\":\"\"}],\"matchBrackets\":[{\"label\":\"matchBrackets\",\"type\":\"list\",\"value\":\"true\",\"options\":\"true,false\",\"default\":\"true\",\"desc\":\"\"}],\"activeLine\":[{\"label\":\"activeLine\",\"type\":\"list\",\"value\":\"false\",\"options\":\"true,false\",\"default\":\"false\",\"desc\":\"\"}],\"emmet\":[{\"label\":\"emmet\",\"type\":\"list\",\"value\":\"true\",\"options\":\"true,false\",\"default\":\"true\",\"desc\":\"\"}],\"search\":[{\"label\":\"search\",\"type\":\"list\",\"value\":\"true\",\"options\":\"true,false\",\"default\":\"true\",\"desc\":\"\"}],\"indentWithTabs\":[{\"label\":\"indentWithTabs\",\"type\":\"list\",\"value\":\"true\",\"options\":\"true,false\",\"default\":\"true\",\"desc\":\"\"}],\"undoDepth\":[{\"label\":\"undoDepth\",\"type\":\"int\",\"value\":\"200\",\"default\":\"200\",\"desc\":\"\"}],\"historyEventDelay\":[{\"label\":\"historyEventDelay\",\"type\":\"int\",\"value\":\"1250\",\"default\":\"1250\",\"desc\":\"\"}]}",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798485803,
+        "editedon": 1798485803
+      },
+      {
+        "id": 3,
+        "name": "OutdatedExtrasCheck",
+        "description": "<strong>1.4.6</strong> Check for Outdated critical extras not compatible with EVO 1.4.6",
+        "editor_type": 0,
+        "category": 1,
+        "cache_type": 0,
+        "plugincode": "/**\r\n * OutdatedExtrasCheck\r\n *\r\n * Check for Outdated critical extras not compatible with EVO 1.4.6\r\n *\r\n * @category\tplugin\r\n * @version     1.4.6\r\n * @license \thttp://www.gnu.org/copyleft/gpl.html GNU Public License (GPL)\r\n * @package     evo\r\n * @author      Author: Nicola Lambathakis\r\n * @internal    @events OnManagerWelcomeHome\r\n * @internal    @properties &wdgVisibility=Show widget for:;menu;All,AdminOnly,AdminExcluded,ThisRoleOnly,ThisUserOnly;AdminOnly &ThisRole=Run only for this role:;string;;;(role id) &ThisUser=Run only for this user:;string;;;(username)\r\n * @internal    @modx_category Manager and Admin\r\n * @internal    @installset base\r\n * @internal    @disabled 0\r\n */\r\n\r\nrequire MODX_BASE_PATH . 'assets/plugins/extrascheck/OutdatedExtrasCheck.plugin.php';\r\n",
+        "locked": 0,
+        "properties": "{\"wdgVisibility\":[{\"label\":\"Show widget for:\",\"type\":\"menu\",\"value\":\"AdminOnly\",\"options\":\"All,AdminOnly,AdminExcluded,ThisRoleOnly,ThisUserOnly\",\"default\":\"AdminOnly\",\"desc\":\"\"}],\"ThisRole\":[{\"label\":\"Run only for this role:\",\"type\":\"string\",\"value\":\"\",\"default\":\"\",\"desc\":\"\"}],\"ThisUser\":[{\"label\":\"Run only for this user:\",\"type\":\"string\",\"value\":\"\",\"default\":\"\",\"desc\":\"\"}]}",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798485804,
+        "editedon": 1798485804
+      },
+      {
+        "id": 4,
+        "name": "TransAlias",
+        "description": "<strong>1.0.4</strong> Human readible URL translation supporting multiple languages and overrides",
+        "editor_type": 0,
+        "category": 1,
+        "cache_type": 0,
+        "plugincode": "require MODX_BASE_PATH.'assets/plugins/transalias/plugin.transalias.php';",
+        "locked": 0,
+        "properties": "{\"table_name\":[{\"label\":\"Trans table\",\"type\":\"list\",\"value\":\"russian\",\"options\":\"common,russian,dutch,german,czech,utf8,utf8lowercase\",\"default\":\"russian\",\"desc\":\"\"}],\"char_restrict\":[{\"label\":\"Restrict alias to\",\"type\":\"list\",\"value\":\"lowercase alphanumeric\",\"options\":\"lowercase alphanumeric,alphanumeric,legal characters\",\"default\":\"lowercase alphanumeric\",\"desc\":\"\"}],\"remove_periods\":[{\"label\":\"Remove Periods\",\"type\":\"list\",\"value\":\"No\",\"options\":\"Yes,No\",\"default\":\"No\",\"desc\":\"\"}],\"word_separator\":[{\"label\":\"Word Separator\",\"type\":\"list\",\"value\":\"dash\",\"options\":\"dash,underscore,none\",\"default\":\"dash\",\"desc\":\"\"}],\"override_tv\":[{\"label\":\"Override TV name\",\"type\":\"string\",\"value\":\"\",\"default\":\"\",\"desc\":\"\"}]}",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798485804,
+        "editedon": 1798485804
+      },
+      {
+        "id": 5,
+        "name": "Updater",
+        "description": "<strong>0.9.2</strong> show message about outdated CMS version",
+        "editor_type": 0,
+        "category": 1,
+        "cache_type": 0,
+        "plugincode": "require MODX_BASE_PATH.'assets/plugins/updater/plugin.updater.php';\r\n",
+        "locked": 0,
+        "properties": "{\"wdgVisibility\":[{\"label\":\"Show widget for:\",\"type\":\"menu\",\"value\":\"All\",\"options\":\"All,AdminOnly,AdminExcluded,ThisRoleOnly,ThisUserOnly\",\"default\":\"All\",\"desc\":\"\"}],\"ThisRole\":[{\"label\":\"Show only to this role id:\",\"type\":\"string\",\"value\":\"\",\"default\":\"\",\"desc\":\"\"}],\"ThisUser\":[{\"label\":\"Show only to this username:\",\"type\":\"string\",\"value\":\"\",\"default\":\"\",\"desc\":\"\"}],\"showButton\":[{\"label\":\"Show Update Button:\",\"type\":\"menu\",\"value\":\"AdminOnly\",\"options\":\"show,hide,AdminOnly\",\"default\":\"AdminOnly\",\"desc\":\"\"}]}",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798485804,
+        "editedon": 1798485804
+      },
+      {
+        "id": 6,
+        "name": "PageBuilder",
+        "description": "PageBuilder 1.3.11",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "plugincode": "//<?php\n/**\n * PageBuilder\n * \n * Creates form for manage content sections\n *\n * @category    plugin\n * @version     1.3.11\n * @author      mnoskov\n * @internal    @properties &tabName=Tab name;text;Page Builder &addType=Add type;menu;dropdown,icons,images;dropdown &placement=Placement;menu;content,tab;tab &order=Default container ordering;text;0\n * @internal    @events OnWebPageInit,OnManagerPageInit,OnDocFormRender,OnDocFormSave,OnBeforeEmptyTrash,OnDocDuplicate \n * @internal    @modx_category Manager and Admin\n * @internal    @installset base,sample\n */\n\ninclude_once MODX_BASE_PATH . 'assets/plugins/pagebuilder/pagebuilder.php';\n\n$e = &$modx->event;\n\nswitch ($e->name) {\n    case 'OnWebPageInit':\n    case 'OnManagerPageInit': {\n        $modx->db->query(\"DELETE FROM \" . $modx->getFullTableName('site_plugin_events') . \"\n            WHERE pluginid IN (\n               SELECT id\n               FROM \" . $modx->getFullTableName('site_plugins') . \"\n               WHERE name = '\" . $e->activePlugin . \"'\n               AND disabled = 0\n            )\n            AND evtid IN (\n               SELECT id\n               FROM \" . $modx->getFullTableName('system_eventnames') . \"\n               WHERE name IN ('OnWebPageInit', 'OnManagerPageInit')\n            )\");\n\n        $modx->clearCache('full');\n\n        (new PageBuilder($modx))->install();\n\n        return;\n    }\n\n    case 'OnDocFormRender': {\n        $e->output((new PageBuilder($modx))->renderForm());\n        return;\n    }\n\n    case 'OnDocFormSave': {\n        (new PageBuilder($modx))->save();\n        return;\n    }\n\n    case 'OnBeforeEmptyTrash': {\n        (new PageBuilder($modx))->delete();\n        return;\n    }\n\n    case 'OnDocDuplicate': {\n        (new PageBuilder($modx))->duplicate();\n        return;\n    }\n}\n\n\n",
+        "locked": 0,
+        "properties": "",
+        "disabled": 0,
+        "moduleguid": "",
+        "createdon": 1798486660,
+        "editedon": 1798486660
+      },
+      {
+        "id": 7,
+        "name": "Template Registry Auto Generate",
+        "description": "Auto-generate template registry on TV/template save/delete",
+        "editor_type": 0,
+        "category": 0,
+        "cache_type": 0,
+        "plugincode": "$handledEvents = ['OnTVFormSave', 'OnTVFormDelete', 'OnTempFormSave', 'OnTempFormDelete'];\r\n$currentEvent = isset($modx->event->name) ? (string) $modx->event->name : '';\r\nif (!in_array($currentEvent, $handledEvents, true)) {\r\n    return;\r\n}\r\n\r\ntry {\r\n    $config = function_exists('config') ? (array) config('template-registry', []) : [];\r\n\r\n    $generator = new \\WrkAndreev\\EvocmsTemplateRegistry\\Services\\TemplateRegistryGenerator($config);\r\n    $payload = $generator->buildPayload();\r\n\r\n    $output = trim((string) ($config['output'] ?? ''));\r\n    if ($output === '') {\r\n        $output = 'core/custom/packages/Main/generated/registry';\r\n    }\r\n\r\n    $format = strtolower((string) ($config['format'] ?? 'all'));\r\n    if (!in_array($format, ['json', 'md', 'php', 'all'], true)) {\r\n        $format = 'all';\r\n    }\r\n\r\n    $generator->writePayload($payload, $output, $format);\r\n} catch (\\Throwable $e) {\r\n    if (isset($modx) && is_object($modx) && method_exists($modx, 'logEvent')) {\r\n        $modx->logEvent(0, 3, 'Template Registry plugin error: ' . $e->getMessage(), 'Template Registry');\r\n    }\r\n}",
+        "locked": 0,
+        "properties": "",
+        "disabled": 0,
+        "moduleguid": "template-registry-autogen",
+        "createdon": 1798490315,
+        "editedon": 1798832529
+      }
+    ],
+    "site_modules": [
+      {
+        "id": 1,
+        "name": "Extras",
+        "description": "<strong>0.1.3</strong> first repository for Evolution CMS",
+        "editor_type": 0,
+        "disabled": 0,
+        "category": 1,
+        "wrap": 0,
+        "locked": 0,
+        "icon": "",
+        "enable_resource": 0,
+        "resourcefile": "",
+        "createdon": 1798485803,
+        "editedon": 1798485803,
+        "guid": "store435243542tf542t5t",
+        "enable_sharedparams": 1,
+        "properties": "",
+        "modulecode": " \r\n/**\r\n * Extras\r\n * \r\n * first repository for Evolution CMS\r\n * \r\n * @category\tmodule\r\n * @version \t0.1.3\r\n * @internal\t@properties\r\n * @internal\t@guid store435243542tf542t5t\t\r\n * @internal\t@shareparams 1\r\n * @internal\t@dependencies requires files located at /assets/modules/store/\r\n * @internal\t@modx_category Manager and Admin\r\n * @internal    @installset base, sample\r\n * @lastupdate  25/11/2016\r\n */\r\n\r\n//AUTHORS: Bumkaka & Dmi3yy \r\ninclude_once('../assets/modules/store/core.php');"
+      },
+      {
+        "id": 2,
+        "name": "Template Registry API",
+        "description": "Toggle access to Template Registry API",
+        "editor_type": 0,
+        "disabled": 0,
+        "category": 0,
+        "wrap": 0,
+        "locked": 0,
+        "icon": "fa fa-database",
+        "enable_resource": 0,
+        "resourcefile": "",
+        "createdon": 1798490312,
+        "editedon": 1798490312,
+        "guid": "template-registry-api-module",
+        "enable_sharedparams": 0,
+        "properties": "",
+        "modulecode": "<?php\r\n$prefix = trim((string) config('template-registry.api.admin_prefix', 'template-registry-admin'), '/');\r\n$url = '/' . $prefix . '/access';\r\n\r\necho '<iframe src=\"' . htmlspecialchars($url, ENT_QUOTES, 'UTF-8') . '\" style=\"display:block;width:100%;height:calc(100vh - 24px);min-height:calc(100vh - 24px);border:0;background:#fff\"></iframe>';"
+      }
+    ],
+    "site_content": [
+      {
+        "id": 1,
+        "type": "document",
+        "contentType": "text/html",
+        "pagetitle": "КМ-ИНИЦИАТИВА",
+        "longtitle": "Welcome to the Evolution CMS Content Management System",
+        "description": "ИТ-решения для стабильной работы бизнеса: сопровождение, автоматизация и развитие ИТ-инфраструктуры.",
+        "alias": "minimal-base",
+        "link_attributes": "",
+        "published": 1,
+        "pub_date": 0,
+        "unpub_date": 0,
+        "parent": 0,
+        "isfolder": 0,
+        "introtext": "",
+        "content": "",
+        "richtext": 1,
+        "template": 2,
+        "menuindex": 1,
+        "searchable": 1,
+        "cacheable": 1,
+        "createdby": 0,
+        "createdon": 1130304721,
+        "editedby": 1,
+        "editedon": 1130304927,
+        "deleted": 0,
+        "deletedon": 0,
+        "deletedby": 0,
+        "publishedon": 1130304721,
+        "publishedby": 1,
+        "menutitle": "Base Install",
+        "hide_from_tree": 0,
+        "privateweb": 0,
+        "privatemgr": 0,
+        "content_dispo": 0,
+        "hidemenu": 0,
+        "alias_visible": 1
+      },
+      {
+        "id": 2,
+        "type": "document",
+        "contentType": "text/html",
+        "pagetitle": "Услуги",
+        "longtitle": "Услуги",
+        "description": "Услуги КМ-ИНИЦИАТИВА: ИТ-решения для стабильной работы бизнеса.",
+        "alias": "service",
+        "link_attributes": "",
+        "published": 1,
+        "pub_date": 0,
+        "unpub_date": 0,
+        "parent": 0,
+        "isfolder": 0,
+        "introtext": "",
+        "content": "",
+        "richtext": 1,
+        "template": 3,
+        "menuindex": 3,
+        "searchable": 1,
+        "cacheable": 1,
+        "createdby": 0,
+        "createdon": 1798821983,
+        "editedby": 1,
+        "editedon": 1798821983,
+        "deleted": 0,
+        "deletedon": 0,
+        "deletedby": 0,
+        "publishedon": 1798821983,
+        "publishedby": 1,
+        "menutitle": "Услуги",
+        "hide_from_tree": 0,
+        "privateweb": 0,
+        "privatemgr": 0,
+        "content_dispo": 0,
+        "hidemenu": 0,
+        "alias_visible": 1
+      },
+      {
+        "id": 3,
+        "type": "document",
+        "contentType": "text/html",
+        "pagetitle": "О компании",
+        "longtitle": "О компании",
+        "description": "Информация о компании КМ-ИНИЦИАТИВА.",
+        "alias": "company",
+        "link_attributes": "",
+        "published": 1,
+        "pub_date": 0,
+        "unpub_date": 0,
+        "parent": 0,
+        "isfolder": 0,
+        "introtext": "",
+        "content": "",
+        "richtext": 1,
+        "template": 4,
+        "menuindex": 2,
+        "searchable": 1,
+        "cacheable": 1,
+        "createdby": 0,
+        "createdon": 1798821983,
+        "editedby": 1,
+        "editedon": 1798821983,
+        "deleted": 0,
+        "deletedon": 0,
+        "deletedby": 0,
+        "publishedon": 1798821983,
+        "publishedby": 1,
+        "menutitle": "О компании",
+        "hide_from_tree": 0,
+        "privateweb": 0,
+        "privatemgr": 0,
+        "content_dispo": 0,
+        "hidemenu": 0,
+        "alias_visible": 1
+      },
+      {
+        "id": 4,
+        "type": "document",
+        "contentType": "text/html",
+        "pagetitle": "Контакты",
+        "longtitle": "Контакты",
+        "description": "Контактная информация КМ-ИНИЦИАТИВА.",
+        "alias": "contacts",
+        "link_attributes": "",
+        "published": 1,
+        "pub_date": 0,
+        "unpub_date": 0,
+        "parent": 0,
+        "isfolder": 0,
+        "introtext": "",
+        "content": "",
+        "richtext": 1,
+        "template": 5,
+        "menuindex": 5,
+        "searchable": 1,
+        "cacheable": 1,
+        "createdby": 0,
+        "createdon": 1798821983,
+        "editedby": 1,
+        "editedon": 1798821983,
+        "deleted": 0,
+        "deletedon": 0,
+        "deletedby": 0,
+        "publishedon": 1798821983,
+        "publishedby": 1,
+        "menutitle": "Контакты",
+        "hide_from_tree": 0,
+        "privateweb": 0,
+        "privatemgr": 0,
+        "content_dispo": 0,
+        "hidemenu": 0,
+        "alias_visible": 1
+      },
+      {
+        "id": 5,
+        "type": "document",
+        "contentType": "text/html",
+        "pagetitle": "Стоимость услуг",
+        "longtitle": "Стоимость услуг",
+        "description": "Прайс-лист и стоимость услуг КМ-ИНИЦИАТИВА.",
+        "alias": "service-pricing",
+        "link_attributes": "",
+        "published": 1,
+        "pub_date": 0,
+        "unpub_date": 0,
+        "parent": 0,
+        "isfolder": 0,
+        "introtext": "",
+        "content": "",
+        "richtext": 1,
+        "template": 4,
+        "menuindex": 4,
+        "searchable": 1,
+        "cacheable": 1,
+        "createdby": 0,
+        "createdon": 1798821983,
+        "editedby": 1,
+        "editedon": 1798821983,
+        "deleted": 0,
+        "deletedon": 0,
+        "deletedby": 0,
+        "publishedon": 1798821983,
+        "publishedby": 1,
+        "menutitle": "Стоимость услуг",
+        "hide_from_tree": 0,
+        "privateweb": 0,
+        "privatemgr": 0,
+        "content_dispo": 0,
+        "hidemenu": 0,
+        "alias_visible": 1
+      }
+    ],
+    "pagebuilder": [
+      {
+        "id": 45,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "home_banner",
+        "values": "{\"image\":\"assets/templates/original/images/banner.jpg\",\"image_alt\":\"Разработка программного обеспечения\"}",
+        "visible": 1,
+        "index": 0
+      },
+      {
+        "id": 46,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "service_cards",
+        "values": "{\"title\":\"Наши услуги\",\"anchor\":\"\",\"items\":[]}",
+        "visible": 1,
+        "index": 2
+      },
+      {
+        "id": 47,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "advantages",
+        "values": "{\"title\":\"Почему выбирают КМ-ИНИЦИАТИВА\",\"anchor\":\"\",\"items\":[{\"icon\":\"01\",\"title\":\"Комплексный подход\",\"text\":\"Помогаем рассматривать ИТ-задачи в связи с задачами организации.\"},{\"icon\":\"02\",\"title\":\"Разные направления компетенций\",\"text\":\"Сочетаем сопровождение инфраструктуры, автоматизацию и разработку.\"},{\"icon\":\"03\",\"title\":\"Сопровождение и развитие\",\"text\":\"ИТ-инфраструктура должна поддерживаться и развиваться вместе с бизнесом.\"},{\"icon\":\"04\",\"title\":\"Задачи организаций\",\"text\":\"Фокусируем решения на практической пользе для работы организации.\"}]}",
+        "visible": 1,
+        "index": 3
+      },
+      {
+        "id": 48,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "text_image",
+        "values": "{\"title\":\"КМ-ИНИЦИАТИВА — ваш партнёр в сфере информационных технологий\",\"body\":\"<p>Компания помогает организациям решать задачи, связанные с информационными технологиями, автоматизацией и развитием ИТ-инфраструктуры.</p><p>Подход строится вокруг понятных решений и последовательного сопровождения.</p>\",\"image\":\"\",\"alt\":\"\",\"image_position\":\"right\",\"link_resource\":\"1\",\"link_label\":\"Подробнее о компании\",\"anchor\":\"about-company\"}",
+        "visible": 1,
+        "index": 4
+      },
+      {
+        "id": 49,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "gallery",
+        "values": "{\"title\":\"Наши работы\",\"source_resource\":\"1\",\"anchor\":\"works\",\"items\":[]}",
+        "visible": 1,
+        "index": 5
+      },
+      {
+        "id": 50,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "news",
+        "values": "{\"title\":\"Новости компании\",\"source_resource\":\"1\",\"limit\":\"3\",\"show_date\":{\"0\":\"1\"},\"show_image\":{\"0\":\"1\"},\"anchor\":\"news\"}",
+        "visible": 1,
+        "index": 6
+      },
+      {
+        "id": 51,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "cta",
+        "values": "{\"title\":\"Нужна помощь с ИТ-инфраструктурой?\",\"text\":\"<p>Свяжитесь с компанией, когда появится подтверждённая страница контактов.</p>\",\"button_label\":\"Связаться с нами\",\"button_link_resource\":\"1\",\"theme\":\"default\",\"anchor\":\"contact\"}",
+        "visible": 1,
+        "index": 7
+      },
+      {
+        "id": 52,
+        "document_id": 1,
+        "container": "default",
+        "title": "",
+        "config": "section_tiles",
+        "values": "{\"items\":[{\"image\":\"assets/templates/original/images/ico1.png\",\"image_alt\":\"IT - Аутсорсинг\",\"label\":\"IT - Аутсорсинг\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico2.png\",\"image_alt\":\"Обслуживание компьютеров\",\"label\":\"Обслуживание компьютеров\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico3.png\",\"image_alt\":\"Сети и телефония\",\"label\":\"Сети и телефония\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico4.png\",\"image_alt\":\"Видеонаблюдение\",\"label\":\"Видеонаблюдение\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico5.png\",\"image_alt\":\"1С Предприятие\",\"label\":\"1С Предприятие\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico6.png\",\"image_alt\":\"Разработка программного обеспечения\",\"label\":\"Разработка программного обеспечения\",\"link\":\"/service\"},{\"image\":\"assets/templates/original/images/ico7.png\",\"image_alt\":\"Создание и поддержка сайтов\",\"label\":\"Создание и поддержка сайтов\",\"link\":\"/service\"}]}",
+        "visible": 1,
+        "index": 1
+      }
+    ]
+  },
+  "plugin_events": [
+    {
+      "plugin": "AboutEvoWidget",
+      "event": "OnManagerWelcomeHome",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnChunkFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnDocFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnModFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnPluginFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnRichTextEditorInit",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnSnipFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnTVFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "CodeMirror",
+      "event": "OnTempFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "OutdatedExtrasCheck",
+      "event": "OnManagerWelcomeHome",
+      "priority": 1
+    },
+    {
+      "plugin": "PageBuilder",
+      "event": "OnBeforeEmptyTrash",
+      "priority": 0
+    },
+    {
+      "plugin": "PageBuilder",
+      "event": "OnDocDuplicate",
+      "priority": 0
+    },
+    {
+      "plugin": "PageBuilder",
+      "event": "OnDocFormRender",
+      "priority": 0
+    },
+    {
+      "plugin": "PageBuilder",
+      "event": "OnDocFormSave",
+      "priority": 0
+    },
+    {
+      "plugin": "Template Registry Auto Generate",
+      "event": "OnTVFormDelete",
+      "priority": 0
+    },
+    {
+      "plugin": "Template Registry Auto Generate",
+      "event": "OnTVFormSave",
+      "priority": 0
+    },
+    {
+      "plugin": "Template Registry Auto Generate",
+      "event": "OnTempFormDelete",
+      "priority": 0
+    },
+    {
+      "plugin": "Template Registry Auto Generate",
+      "event": "OnTempFormSave",
+      "priority": 0
+    },
+    {
+      "plugin": "TransAlias",
+      "event": "OnStripAlias",
+      "priority": 0
+    },
+    {
+      "plugin": "Updater",
+      "event": "OnManagerWelcomeHome",
+      "priority": 2
+    },
+    {
+      "plugin": "Updater",
+      "event": "OnPageNotFound",
+      "priority": 0
+    },
+    {
+      "plugin": "Updater",
+      "event": "OnSiteRefresh",
+      "priority": 0
+    }
+  ],
+  "settings": {
+    "_token": "LXiB9LH1YPDv0TgnyeLOM9xb6PHHW2CTeLSCdm8L",
+    "a": "30",
+    "alias_listing": "1",
+    "allow_duplicate_alias": "0",
+    "allow_eval": "with_scan",
+    "allow_multiple_emails": "0",
+    "auto_menuindex": "1",
+    "auto_template_logic": "sibling",
+    "automatic_alias": "1",
+    "blocked_minutes": "60",
+    "cache_default": "1",
+    "cache_type": "2",
+    "captcha_words": "EVO,Access,Better,BitCode,Chunk,Cache,Desc,Design,Excell,Enjoy,URLs,TechView,Gerald,Griff,Humphrey,Holiday,Intel,Integration,Joystick,Join(),Oscope,Genetic,Light,Likeness,Marit,Maaike,Niche,Netherlands,Ordinance,Oscillo,Parser,Phusion,Query,Question,Regalia,Righteous,Snippet,Sentinel,Template,Thespian,Unity,Enterprise,Verily,Tattoo,Veri,Website,WideWeb,Yap,Yellow,Zebra,Zygote",
+    "captcha_words_default": "EVO,Access,Better,BitCode,Chunk,Cache,Desc,Design,Excell,Enjoy,URLs,TechView,Gerald,Griff,Humphrey,Holiday,Intel,Integration,Joystick,Join(),Oscope,Genetic,Light,Likeness,Marit,Maaike,Niche,Netherlands,Ordinance,Oscillo,Parser,Phusion,Query,Question,Regalia,Righteous,Snippet,Sentinel,Template,Thespian,Unity,Enterprise,Verily,Tattoo,Veri,Website,WideWeb,Yap,Yellow,Zebra,Zygote",
+    "check_files_onlogin": "index.php\r\n.htaccess\r\nmanager/index.php\r\ncore/config/database/connections/default.php",
+    "chunk_processor": "DLTemplate",
+    "clean_uploaded_filename": "1",
+    "clientResize": "0",
+    "ControllerNamespace": "",
+    "custom_contenttype": "application/rss+xml,application/pdf,application/vnd.ms-word,application/vnd.ms-excel,text/html,text/css,text/xml,text/javascript,text/plain,application/json",
+    "datepicker_offset": "-10",
+    "datetime_format": "dd-mm-YYYY",
+    "default_template": "2",
+    "denyExtensionRename": "0",
+    "denyZipDownload": "0",
+    "disable_chunk_cache": "0",
+    "disable_plugins_cache": "0",
+    "disable_snippet_cache": "0",
+    "editor_css_path": "",
+    "editor_css_selectors": "",
+    "email_method": "mail",
+    "email_sender_method": "1",
+    "emailsender": "admin@local.ru",
+    "emailsubject": "Данные для авторизации",
+    "emailsubject_default": "Данные для авторизации",
+    "enable_bindings": "1",
+    "enable_cache": "1",
+    "error_page": "1",
+    "error_reporting": "1",
+    "failed_login_attempts": "3",
+    "fck_editor_autolang": "0",
+    "fck_editor_toolbar": "standard",
+    "fe_editor_lang": "ru",
+    "filemanager_path": "/var/www/html/",
+    "friendly_alias_urls": "1",
+    "friendly_url_prefix": "",
+    "friendly_url_suffix": "",
+    "friendly_urls": "1",
+    "global_tabs": "1",
+    "group_tvs": "0",
+    "jpegQuality": "90",
+    "lang_code": "ru",
+    "login_bg": "",
+    "login_form_position": "left",
+    "login_form_style": "dark",
+    "login_logo": "",
+    "make_folders": "0",
+    "manager_direction": "ltr",
+    "manager_language": "ru",
+    "manager_layout": "4",
+    "manager_menu_position": "top",
+    "manager_theme": "default",
+    "manager_theme_mode": "3",
+    "maxImageHeight": "2200",
+    "maxImageWidth": "2600",
+    "modx_charset": "UTF-8",
+    "new_file_permissions": "0644",
+    "new_folder_permissions": "0755",
+    "noThumbnailsRecreation": "0",
+    "number_of_logs": "100",
+    "number_of_results": "30",
+    "old_template": "2",
+    "publish_default": "1",
+    "rb_base_dir": "/var/www/html/assets/",
+    "rb_base_url": "assets/",
+    "rb_webuser": "0",
+    "reload_captcha_words": "",
+    "reload_emailsubject": "",
+    "reload_site_unavailable": "",
+    "reload_system_email_webreminder_message": "",
+    "reload_websignupemail_message": "",
+    "remember_last_tab": "1",
+    "resource_tree_node_name": "pagetitle",
+    "safe_functions_at_eval": "time,date,strtotime,strftime",
+    "search_default": "1",
+    "send_errormail": "0",
+    "seostrict": "1",
+    "server_offset_time": "0",
+    "session_timeout": "15",
+    "session.cookie.lifetime": "604800",
+    "settings_version": "3.1.31",
+    "show_fullscreen_btn": "0",
+    "show_newresource_btn": "0",
+    "show_picker": "0",
+    "showHiddenFiles": "0",
+    "site_id": "6b32b72bd4616",
+    "site_name": "КМ-ИНИЦИАТИВА",
+    "site_start": "1",
+    "site_status": "1",
+    "site_unavailable_message": "В настоящее время сайт недоступен.",
+    "site_unavailable_page": "",
+    "siteunavailable_message_default": "ru",
+    "smtp_auth": "0",
+    "smtp_autotls": "0",
+    "smtp_host": "smtp.example.com",
+    "smtp_port": "25",
+    "smtp_secure": "none",
+    "smtp_username": "emailsender",
+    "strip_image_paths": "1",
+    "sys_files_checksum": "a:4:{s:23:\"/var/www/html/index.php\";s:32:\"dee6a35d6c623ec61169559bf7649cbf\";s:23:\"/var/www/html/.htaccess\";s:32:\"4d525766cb6232034562a1732ec06a9c\";s:31:\"/var/www/html/manager/index.php\";s:32:\"e52a5ffb2d3f00e9e351cb1dab468769\";s:58:\"/var/www/html/core/config/database/connections/default.php\";s:32:\"bca0f511769c1b7537dea3f6ad3960a5\";}",
+    "system_email_webreminder_default": "Здравствуйте, [+uid+]!\r\n\r\nЧтобы активировать ваш новый пароль, перейдите по следующей ссылке:\r\n\r\n[+surl+]\r\n\r\nПозже вы сможете использовать следующий пароль для авторизации: [+pwd+]\r\n\r\nЕсли это письмо пришло к вам по ошибке, пожалуйста, проигнорируйте его.\r\n\r\nС уважением, Администрация",
+    "system_email_websignup_default": "Здравствуйте, [+uid+]!\r\n\r\nВаши данные для авторизации на [+sname+]:\r\n\r\nИмя пользователя: [+uid+]\r\nПароль: [+pwd+]\r\n\r\nПосле успешной авторизации на [+sname+] ([+surl+]), вы сможете изменить свой пароль.\r\n\r\nС уважением, Администрация",
+    "theme_refresher": "",
+    "thumbHeight": "150",
+    "thumbsDir": ".thumbs",
+    "thumbWidth": "150",
+    "tree_page_click": "27",
+    "tree_show_protected": "0",
+    "udperms_allowroot": "0",
+    "unauthorized_page": "1",
+    "UpgradeRepository": "",
+    "upload_files": "bmp,ico,gif,jpeg,jpg,png,psd,tif,tiff,fla,flv,swf,aac,au,avi,css,cache,doc,docx,gz,gzip,htaccess,htm,html,js,mp3,mp4,mpeg,mpg,ods,odp,odt,pdf,ppt,pptx,rar,tar,tgz,txt,wav,wmv,xls,xlsx,xml,z,zip,JPG,JPEG,PNG,GIF,svg,webp,tpl",
+    "upload_images": "bmp,ico,gif,jpeg,jpg,png,psd,tif,tiff,svg,webp",
+    "upload_maxsize": "10485760",
+    "upload_media": "au,avi,mp3,mp4,mpeg,mpg,wav,wmv",
+    "use_alias_path": "1",
+    "use_breadcrumbs": "0",
+    "use_browser": "1",
+    "use_captcha": "0",
+    "use_editor": "1",
+    "use_udperms": "1",
+    "validate_referer": "1",
+    "warning_visibility": "0",
+    "webpwdreminder_message": "Здравствуйте, [+uid+]!\r\n\r\nЧтобы активировать ваш новый пароль, перейдите по следующей ссылке:\r\n\r\n[+surl+]\r\n\r\nПозже вы сможете использовать следующий пароль для авторизации: [+pwd+]\r\n\r\nЕсли это письмо пришло к вам по ошибке, пожалуйста, проигнорируйте его.\r\n\r\nС уважением, Администрация",
+    "websignupemail_message": "Здравствуйте, [+uid+]!\r\n\r\nВаши данные для авторизации на [+sname+]:\r\n\r\nИмя пользователя: [+uid+]\r\nПароль: [+pwd+]\r\n\r\nПосле успешной авторизации на [+sname+] ([+surl+]), вы сможете изменить свой пароль.\r\n\r\nС уважением, Администрация",
+    "which_browser": "mcpuk",
+    "which_editor": "none",
+    "xhtml_urls": "0"
+  }
+}

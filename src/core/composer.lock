@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "492facfeb39454b5057a60f0bcef461e",
+    "content-hash": "f90362669cfe1900fd7614064d628497",
     "packages": [
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -7536,6 +7536,46 @@
                 "source": "https://github.com/wikimedia/composer-merge-plugin/tree/v2.1.0"
             },
             "time": "2023-04-15T19:07:00+00:00"
+        },
+        {
+            "name": "wrkandreev/evocms-template-registry",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wrkandreev/evocms-template-registry.git",
+                "reference": "63ddc01ae5f173757af8c79c2a5ea0c348e2da9b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wrkandreev/evocms-template-registry/zipball/63ddc01ae5f173757af8c79c2a5ea0c348e2da9b",
+                "reference": "63ddc01ae5f173757af8c79c2a5ea0c348e2da9b",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            },
+            "default-branch": true,
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "WrkAndreev\\EvocmsTemplateRegistry\\EvocmsTemplateRegistryServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "WrkAndreev\\EvocmsTemplateRegistry\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "Template to controller/view/TV registry generator for Evolution CMS",
+            "support": {
+                "source": "https://github.com/wrkandreev/evocms-template-registry/tree/main"
+            },
+            "time": "2026-10-25T10:52:14+00:00"
         }
     ],
     "packages-dev": [
@@ -8671,7 +8711,8 @@
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
-        "roave/security-advisories": 20
+        "roave/security-advisories": 20,
+        "wrkandreev/evocms-template-registry": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
@@ -8687,5 +8728,5 @@
         "lib-libxml": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

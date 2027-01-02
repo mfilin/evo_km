@@ -62,8 +62,15 @@
     "evocms-services/user-manager": "1.*",
     "evocms-services/document-manager": "1.*",
     "evolution-cms/salo": "1.*",
-    "pathologic/modxapi": "1.*"
+    "pathologic/modxapi": "1.*",
+    "wrkandreev/evocms-template-registry": "dev-main"
   },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/wrkandreev/evocms-template-registry.git"
+    }
+  ],
   "require-dev": {
     "roave/security-advisories": "dev-master"
   },

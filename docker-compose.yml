@@ -5,13 +5,26 @@ services:
       dockerfile: Dockerfile
     container_name: evo_km_web
     restart: unless-stopped
-    command: >-
-      sh -c "chown -R www-data:www-data /var/www/html/core/storage &&
-      exec apache2-foreground"
     ports:
       - "${WEB_PORT:-8080}:80"
+    environment:
+      DB_TYPE: "${DB_TYPE:-mysql}"
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: "${DB_DATABASE:-evo_km}"
+      DB_USERNAME: "${DB_USERNAME:-evo_user}"
+      DB_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      DB_CHARSET: "${DB_CHARSET:-utf8mb4}"
+      DB_COLLATION: "${DB_COLLATION:-utf8mb4_unicode_ci}"
+      DB_PREFIX: "${DB_PREFIX:-evo_}"
+      DB_STRICT: "${DB_STRICT:-false}"
+      CMS_ADMIN_USERNAME: "${CMS_ADMIN_USERNAME:-admin}"
+      CMS_ADMIN_EMAIL: "${CMS_ADMIN_EMAIL:-admin@local.ru}"
+      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-admin}"
+      CMS_ADMIN_LANGUAGE: "${CMS_ADMIN_LANGUAGE:-ru}"
+      COMPOSER_HOME: /tmp/composer
     volumes:
-      - "${APP_SOURCE_PATH:-D:/Projects/evo_km/src}:/var/www/html"
+      - "${APP_SOURCE_PATH:-./src}:/var/www/html"
       - "./docker/apache/vhost.conf:/etc/apache2/sites-available/000-default.conf:ro"
       - "./docker/php/php.ini:/usr/local/etc/php/conf.d/zz-project.ini:ro"
     depends_on:
@@ -30,9 +43,23 @@ services:
     profiles:
       - tools
     volumes:
-      - "${APP_SOURCE_PATH:-D:/Projects/evo_km/src}:/var/www/html"
+      - "${APP_SOURCE_PATH:-./src}:/var/www/html"
       - "./docker/php/php.ini:/usr/local/etc/php/conf.d/zz-project.ini:ro"
     environment:
+      DB_TYPE: "${DB_TYPE:-mysql}"
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: "${DB_DATABASE:-evo_km}"
+      DB_USERNAME: "${DB_USERNAME:-evo_user}"
+      DB_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      DB_CHARSET: "${DB_CHARSET:-utf8mb4}"
+      DB_COLLATION: "${DB_COLLATION:-utf8mb4_unicode_ci}"
+      DB_PREFIX: "${DB_PREFIX:-evo_}"
+      DB_STRICT: "${DB_STRICT:-false}"
+      CMS_ADMIN_USERNAME: "${CMS_ADMIN_USERNAME:-admin}"
+      CMS_ADMIN_EMAIL: "${CMS_ADMIN_EMAIL:-admin@local.ru}"
+      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-admin}"
+      CMS_ADMIN_LANGUAGE: "${CMS_ADMIN_LANGUAGE:-ru}"
       COMPOSER_HOME: /tmp/composer
     depends_on:
       db:

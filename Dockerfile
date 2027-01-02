@@ -12,3 +12,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 
 WORKDIR /var/www/html
+
+COPY docker/entrypoint.sh /usr/local/bin/evo-entrypoint
+RUN chmod +x /usr/local/bin/evo-entrypoint
+
+ENTRYPOINT ["evo-entrypoint"]
+CMD ["apache2-foreground"]
