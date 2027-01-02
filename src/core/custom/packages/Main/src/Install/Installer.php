@@ -30,6 +30,8 @@ final class Installer
 
     public function install(): void
     {
+        $this->adminPassword();
+
         $this->ensureDirectories();
 
         $this->line('Running database migrations...');
@@ -168,7 +170,7 @@ final class Installer
     {
         $username = (string) (env('CMS_ADMIN_USERNAME') ?: 'admin');
         $email = (string) (env('CMS_ADMIN_EMAIL') ?: 'admin@local.ru');
-        $password = (string) (env('CMS_ADMIN_PASSWORD') ?: 'admin');
+        $password = $this->adminPassword();
 
         $roleId = DB::table('user_roles')->where('name', 'Administrator')->value('id');
         $roleId = $roleId !== null ? (int) $roleId : 0;
@@ -198,6 +200,16 @@ final class Installer
         ]);
         $this->insertAdminAttributes($userId, $roleId, $email);
         $this->line("  created administrator '{$username}'");
+    }
+
+    private function adminPassword(): string
+    {
+        $password = (string) env('CMS_ADMIN_PASSWORD', '');
+        if (trim($password) === '') {
+            throw new RuntimeException('CMS_ADMIN_PASSWORD is not set. Set it in .env before installing.');
+        }
+
+        return $password;
     }
 
     private function insertAdminAttributes(int $userId, int $roleId, string $email): void

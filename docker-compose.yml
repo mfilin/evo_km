@@ -6,7 +6,7 @@ services:
     container_name: evo_km_web
     restart: unless-stopped
     ports:
-      - "${WEB_PORT:-8080}:80"
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
     environment:
       DB_TYPE: "${DB_TYPE:-mysql}"
       DB_HOST: db
@@ -20,7 +20,7 @@ services:
       DB_STRICT: "${DB_STRICT:-false}"
       CMS_ADMIN_USERNAME: "${CMS_ADMIN_USERNAME:-admin}"
       CMS_ADMIN_EMAIL: "${CMS_ADMIN_EMAIL:-admin@local.ru}"
-      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-admin}"
+      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-}"
       CMS_ADMIN_LANGUAGE: "${CMS_ADMIN_LANGUAGE:-ru}"
       COMPOSER_HOME: /tmp/composer
     volumes:
@@ -58,7 +58,7 @@ services:
       DB_STRICT: "${DB_STRICT:-false}"
       CMS_ADMIN_USERNAME: "${CMS_ADMIN_USERNAME:-admin}"
       CMS_ADMIN_EMAIL: "${CMS_ADMIN_EMAIL:-admin@local.ru}"
-      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-admin}"
+      CMS_ADMIN_PASSWORD: "${CMS_ADMIN_PASSWORD:-}"
       CMS_ADMIN_LANGUAGE: "${CMS_ADMIN_LANGUAGE:-ru}"
       COMPOSER_HOME: /tmp/composer
     depends_on:
@@ -96,7 +96,7 @@ services:
       PMA_PORT: 3306
       UPLOAD_LIMIT: 64M
     ports:
-      - "${PMA_PORT:-8081}:80"
+      - "127.0.0.1:${PMA_PORT:-8081}:80"
     depends_on:
       db:
         condition: service_healthy
@@ -108,7 +108,7 @@ services:
     container_name: evo_km_mailpit
     restart: unless-stopped
     ports:
-      - "${MAILPIT_UI_PORT:-8025}:8025"
+      - "127.0.0.1:${MAILPIT_UI_PORT:-8025}:8025"
     networks:
       - evo_net
 

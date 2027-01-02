@@ -10,6 +10,7 @@ AddDefaultCharset utf-8
 #Options +FollowSymlinks
 RewriteEngine On
 RewriteBase /
+RewriteRule ^core/ - [F]
 
 # Fix Apache internal dummy connections from breaking [(site_url)] cache
 RewriteCond %{HTTP_USER_AGENT} ^.*internal\ dummy\ connection.*$ [NC]
